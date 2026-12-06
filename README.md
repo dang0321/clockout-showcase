@@ -1,6 +1,6 @@
 # 🕔 오늘도 퇴근
 
-바탕화면에 띄워 두는 직장인용 Windows 위젯입니다.
+바탕화면에 띄워 두는 직장인용 Windows 위젯입니다.<br>
 퇴근까지 남은 시간, 오늘 번 돈, 월급날과 다음 연휴를 한눈에 보여 줍니다.
 
 **[Microsoft Store에서 무료로 받기](https://apps.microsoft.com/detail/9P4CV3XZ7SS9)**
